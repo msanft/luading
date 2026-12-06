@@ -1,0 +1,1 @@
+{"oid":"x","size":0,"_links":{"verify":{"href":"http://10.0.2.2:28080/verify"},"confirm":{"href":"http://10.0.2.2:28080/confirm","header":{"Connection":"Upgrade","Upgrade":"websocket","Sec-WebSocket-Version":"13","Sec-WebSocket-Key":"dGhlIHNhbXBsZSBub25jZQ=="}}}}
